@@ -7,6 +7,7 @@ import substrate_selection from "./substrate_selection.webp";
 import easychml from "./easychml.webp";
 import tacit from "./tacit.webp";
 import dynamaik from "./dynamaik.webp";
+import prism from "./prism.webp";
 
 // Map from the local filename (used in projects.json "image" field) to the bundled URL
 export const projectImages: Record<string, string> = {
@@ -19,4 +20,5 @@ export const projectImages: Record<string, string> = {
   "easychml.jpg": easychml,
   "tacit.png": tacit,
   "dynamaik.png": dynamaik,
+  "prism.png": prism,
 };
