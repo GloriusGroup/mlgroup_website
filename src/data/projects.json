@@ -12,7 +12,7 @@
   },
   {
     "name": "PRISM",
-    "description": "Structure elucidation from NMR can consume an expert for hours or even days. PRISM addresses this with a bidirectional transformer trained on 1.19 M real experimental spectra: it translates ¹H and ¹³C peak lists into structures with 60.1% stereo-aware top-1 accuracy (72.5% stereo-unaware), and, working in reverse, predicts spectra back from structures, all within seconds.",
+    "description": "Structure elucidation from NMR can consume an expert for hours or even days. PRISM addresses this with a bidirectional transformer trained on 1.19M real experimental spectra: it translates ¹H and ¹³C peak lists into structures with 60.1% stereo-aware top-1 accuracy (72.5% stereo-unaware), and, working in reverse, predicts spectra back from structures, all within seconds.",
     "url": "https://github.com/alhqlearn/PRISM",
     "website": "https://prism.uni-muenster.de/",
     "paper": "https://doi.org/10.1002/anie.7185622",
