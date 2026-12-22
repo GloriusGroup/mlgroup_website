@@ -537,6 +537,8 @@ button:focus-visible {
 
 .hero__buttons {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 1rem;
   margin-top: 2.5rem;
   animation: fadeInUp 0.7s ease-out 0.35s both;

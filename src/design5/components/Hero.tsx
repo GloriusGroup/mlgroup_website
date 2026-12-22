@@ -25,6 +25,14 @@ export function Hero() {
           Meet the Team &darr;
         </a>
         <a
+          href="https://www.uni-muenster.de/Chemie.oc/glorius/index.html"
+          className="hero__btn"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Main Group Website &#8599;
+        </a>
+        <a
           href="https://github.com/GloriusGroup"
           className="hero__btn hero__btn--github"
           target="_blank"
